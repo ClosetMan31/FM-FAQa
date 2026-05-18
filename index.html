@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/images/favicon-32x32.png" />
+
+  <title>FAQ accordion</title>
+</head>
+
+<body>
+  <header class="top-side">
+    <img src="assets/images/background-pattern-desktop.svg" alt="" aria-hidden="true" />
+  </header>
+
+  <main class="down-side">
+    <section class="card" aria-labelledby="faq-heading">
+      <header class="card-header">
+        <img src="assets/images/icon-star.svg" alt="" aria-hidden="true" />
+        <h1 id="faq-heading">FAQs</h1>
+      </header>
+
+      <section class="faq-container">
+        <article class="expandable">
+          <button class="expandable-titlebar" aria-expanded="false">
+            <span class="expandable-title">
+              What is Frontend Mentor, and how will it help me?
+            </span>
+
+            <img class="expand-icon" src="assets/images/icon-plus.svg" alt="" aria-hidden="true" />
+          </button>
+
+          <div class="expandable-content-wrapper">
+            <p class="expandable-content">
+              Frontend Mentor offers realistic coding challenges to help
+              developers improve their frontend coding skills with projects in
+              HTML, CSS, and JavaScript. It's suitable for all levels and
+              ideal for portfolio building.
+            </p>
+          </div>
+
+          <hr />
+        </article>
+
+        <article class="expandable">
+          <button class="expandable-titlebar" aria-expanded="false">
+            <span class="expandable-title">
+              Is Frontend Mentor free?
+            </span>
+
+            <img class="expand-icon" src="assets/images/icon-plus.svg" alt="" aria-hidden="true" />
+          </button>
+
+          <div class="expandable-content-wrapper">
+            <p class="expandable-content">
+              Yes, Frontend Mentor offers both free and premium plans. The
+              free plan includes a selection of projects, while the premium
+              plan provides access to more advanced challenges and additional
+              resources.
+            </p>
+          </div>
+
+          <hr />
+        </article>
+
+        <article class="expandable">
+          <button class="expandable-titlebar" aria-expanded="false">
+            <span class="expandable-title">
+              Can I use Frontend Mentor projects in my portfolio?
+            </span>
+
+            <img class="expand-icon" src="assets/images/icon-plus.svg" alt="" aria-hidden="true" />
+          </button>
+
+          <div class="expandable-content-wrapper">
+            <p class="expandable-content">
+              Yes! You can showcase the projects you build on Frontend Mentor
+              in your portfolio. It’s a great way to demonstrate your frontend
+              development skills to potential employers.
+            </p>
+          </div>
+
+          <hr />
+        </article>
+
+        <article class="expandable">
+          <button class="expandable-titlebar" aria-expanded="false">
+            <span class="expandable-title">
+              How can I get help if I'm stuck on a challenge?
+            </span>
+
+            <img class="expand-icon" src="assets/images/icon-plus.svg" alt="" aria-hidden="true" />
+          </button>
+
+          <div class="expandable-content-wrapper">
+            <p class="expandable-content">
+              You can seek help from the Frontend Mentor community by joining
+              their Discord server, posting in the discussion forums, or
+              reviewing solutions from other developers for inspiration.
+            </p>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
